@@ -117,7 +117,7 @@ index ad365db..1f1ac09 100644
 +
 +    if (m_connected != newConnected) {
 +        m_connected = newConnected;
-+        Q_EMIT q.data()->connectedChanged(m_connected);
++        Q_EMIT q.lock()->connectedChanged(m_connected);
 +    }
 +}
 +
